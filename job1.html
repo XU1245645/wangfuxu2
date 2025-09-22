@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人网页</title>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-image: url("https://picsum.photos/id/1067/1920/1080");
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-position: center;
+            font-family: "仿宋体", serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: rgba(255, 255, 255, 0.85);
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            margin-top: 30px;
+            margin-bottom: 30px;
+        }
+        
+        .header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 20px 0;
+            border-bottom: 2px solid #4682B4;
+            margin-bottom: 30px;
+        }
+        
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #4682B4;
+            font-family: "宋体", serif;
+        }
+        
+        .nav {
+            display: flex;
+        }
+        
+        .nav a {
+            margin-left: 30px;
+            text-decoration: none;
+            color: #4682B4;
+            font-size: 18px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+        
+        .nav a:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 0;
+            background-color: #4682B4;
+            transition: width 0.3s ease;
+        }
+        
+        .nav a:hover:after {
+            width: 100%;
+        }
+        
+        .building-img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        
+        .title {
+            font-family: "宋体", serif;
+            color: #1a5276;
+            font-weight: bold;
+            font-size: 24px;
+            margin: 0 0 20px 0;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        .content {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+        }
+        
+        .section {
+            padding: 25px;
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease;
+        }
+        
+        .section:hover {
+            transform: translateY(-5px);
+        }
+        
+        .section h3 {
+            color: #34495e;
+            margin-top: 0;
+            font-size: 18px;
+        }
+        
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        
+        li {
+            margin-bottom: 10px;
+            position: relative;
+            padding-left: 20px;
+        }
+        
+        li:before {
+            content: "•";
+            color: #4682B4;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+        
+        @media (max-width: 768px) {
+            .content {
+                grid-template-columns: 1fr;
+            }
+            
+            .header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            
+            .nav {
+                margin-top: 15px;
+                width: 100%;
+                justify-content: space-between;
+            }
+            
+            .nav a {
+                margin-left: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">WFX</div>
+            <div class="nav">
+                <a href="#"><i class="fa fa-home mr-1"></i>首页 HOME</a>
+                <a href="#"><i class="fa fa-book mr-1"></i>学业 Studies</a>
+                <a href="#"><i class="fa fa-comment mr-1"></i>资讯 MESSAGE</a>
+                <a href="#"><i class="fa fa-user mr-1"></i>关于我 ABOUT ME</a>
+            </div>
+        </div>
+        
+        <!-- 建筑简笔画图片 -->
+        <img src="images/ba9b5e87-deca-4f7f-80be-6046e97f72a0.png" alt="建筑简笔画" class="building-img">
+        
+        <div class="content">
+            <div class="section" id="about-me">
+                <h2 class="title">ABOUT ME</h2>
+                <p>姓名：王同学</p>
+                <p>山东师范大学</p>
+                <p>信息科学与工程学院</p>
+                <p>计算机科学与技术（非师范）本科在读生</p>
+            </div>
+            
+            <div class="section" id="message">
+                <h2 class="title">MESSAGE</h2>
+                <h3>实践</h3>
+                <p>天地书声图书馆在职志愿者：负责读者借阅、归还管理，师生借阅咨询响应及电子资源使用指导，累计服务时长超 60 小时，协助完成超 30 次馆藏书籍盘点与上架整理。</p>
+                
+                <h3>竞赛</h3>
+                <p>全国校园人工智能算法精英大赛国二：作为团队技术攻坚组核心成员，主要负责数据处理、模块开发与模型优化迭代两大关键环节。</p>
+            </div>
+            
+            <div class="section" id="studies">
+                <h2 class="title">STUDIES</h2>
+                <h3>已修学分：</h3>
+                <p>必修学分：53</p>
+                <p>绩点：4.02/5.0</p>
+                <p>任选学分：4</p>
+                <p>专业排名：10/150</p>
+                
+                <h3>优势学科：</h3>
+                <ul>
+                    <li>数字电路</li>
+                    <li>线性代数</li>
+                    <li>高等数学</li>
+                    <li>C 语言程序设计</li>
+                    <li>Python 程序设计</li>
+                </ul>
+            </div>
+            
+            <div class="section" id="COMPETENCE">
+                <h2 class="title">COMPETENCE</h2>
+                <h3>数学建模与算法应用：</h3>
+                <p>依托线性代数、高等数学而扎实基础，具备多变量问题建模能力（如用矩阵分解优化推荐系统相似性计算），在全国校园人工智能算法精英大赛中参与设计基于改进 CNN 的图像分类模型，解决小样本数据下特征提取精度问题。</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
